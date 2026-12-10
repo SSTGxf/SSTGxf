@@ -12,11 +12,14 @@ Self taught, 18, from Alberta. I learned by forcing myself to experiment with it
 - Xbox compatibility layers, bringing Xbox games to PC and iOS
 - FSR 3 frame generation ports for hardware with no frame gen support
 - Reverse engineering game executables and drivers, then building the thing that makes them work
-
+- Build Tweaks and optimiization fixes to backends (Vulkan, DX11/12 Metal,) 
+- Frequent Learning in Biotech, Bioscience, Biology 
+- Console exploits
+- 
 ## Current focus
 
 - DX11 renderer port for shift-engine, Forza Horizon 1 on the GTX 570
-- ScarlettCompat, GTA 6 compatibility layer
+- ScarlettCompat, Xbox Series S/X compatibility layer
 - Azimuth onto iOS, Forza Horizon 1 on the phone
 
 ## Projects
