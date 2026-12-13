@@ -1,38 +1,48 @@
 # SSTG
 
-Low level graphics, compat layers, and reverse engineering. I make games run where they were never supposed to.
-
-Self taught, 18, from Alberta. I learned by forcing myself to experiment with it all, from heavy code to no code to binary.
+Self-taught developer from Alberta, Canada. I work on low-level graphics, hardware compatibility, reverse engineering, performance engineering and computational biology.
 
 > "if the math doesnt compute in my head, it wont on pc"
 
-## What I do
+## Current research & development
 
-- DirectX 11 backend for shift-engine, the clean-room Forza Horizon 1 engine, so FH1 runs on a GTX 570
-- Xbox compatibility layers, bringing Xbox games to PC and iOS
-- FSR 3 frame generation ports for hardware with no frame gen support
-- Reverse engineering game executables and drivers, then building the thing that makes them work
-- Build Tweaks and optimiization fixes to backends (Vulkan, DX11/12 Metal,) 
-- Frequent Learning in Biotech, Bioscience, Biology 
-- Console exploits
-- 
-## Current focus
+- Extending the useful life of older GPUs through graphics backends, driver research and hardware-specific optimization.
+- Building compatibility layers and runtime tools for console software.
+- Developing Catalyst, an evidence-driven software optimization engine.
+- Experimenting with independent biological language models, simulation and GPU compute.
+- Building development tools to make complex engineering projects easier to maintain.
 
-- DX11 renderer port for shift-engine, Forza Horizon 1 on the GTX 570
-- ScarlettCompat, Xbox Series S/X compatibility layer
-- Azimuth onto iOS, Forza Horizon 1 on the phone
+## Graphics, drivers & compatibility
 
-## Projects
+| Project | Focus |
+| --- | --- |
+| [DX11-Shift-Engine](https://github.com/SSTGxf/DX11-Shift-Engine) | Direct3D 11 renderer and launcher integration for Shift Engine |
+| [Pinyon-FH1Reimagined-DX11-Backend](https://github.com/SSTGxf/Pinyon-FH1Reimagined-DX11-Backend) | Feature-level 11_0 backend for FH1 recompilation; GTX 570 target |
+| [Ferrox / GTX-570-Driver](https://github.com/SSTGxf/GTX-570-Driver) | Experimental Fermi driver development and diagnostics |
+| [Pinyon-NFG](https://github.com/SSTGxf/Pinyon-NFG) | Experimental frame generation |
+| [AMD-Overhaul-Azimuth](https://github.com/SSTGxf/AMD-Overhaul-Azimuth-) | AMD RDNA optimization and D3D12 proxy experiments |
+| [ScarlettCompat](https://github.com/SSTGxf/ScarlettCompat) | Xbox Series compatibility layer research |
+| [SplatLauncher](https://github.com/SSTGxf/SplatLauncher) | Static ARM64 recompilation runtime and launcher |
 
-- [DX11-Shift-Engine](https://github.com/SSTGxf/DX11-Shift-Engine), DirectX 11 RHI backend and launcher GPU selector for shift-engine
-- [Pinyon-FH1Reimagined-DX11-Backend](https://github.com/SSTGxf/Pinyon-FH1Reimagined-DX11-Backend), Direct3D 11 (FL 11_0) backend for Forza Horizon 1 recompilation, tuned on a 1.28 GB GTX 570
-- [AMD-Overhaul-Azimuth-](https://github.com/SSTGxf/AMD-Overhaul-Azimuth-), Drop-in D3D12 proxy for Forza Horizon 2 on Azimuth, tuned for AMD RDNA (RX 5700 XT)
-- [ScarlettCompat](https://github.com/SSTGxf/ScarlettCompat), Xbox compatibility layer
-- [SplatLauncher](https://github.com/SSTGxf/SplatLauncher), Static ARM64 recompilation runtime (SplatNative) and launcher for Splatoon 2 and 3
-- [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan), iPhone system monitor over USB and Wi-Fi
+## Computational biology & GPU research
 
-## Tech
+| Project | Focus |
+| --- | --- |
+| [BioLLM](https://github.com/SSTGxf/BioLLM) | Sinclair biological knowledge model and Yamanaka predictive modeling research |
+| [BioCompute-RDNA](https://github.com/SSTGxf/BioCompute-RDNA) | Biological compute workloads and RDNA-specific acceleration research |
 
-C++20, HLSL, Direct3D 11 and 12, Vulkan, Metal, Python, Swift, CMake, reverse engineering, Xbox 360 and Xbox One internals
+## Developer & system tools
 
-Testbeds: AMD Radeon RX 5700 XT (RDNA1), EVGA GeForce GTX 570 (Fermi, 1.28 GB)
+| Project | Focus |
+| --- | --- |
+| [Catalyst](https://github.com/SSTGxf/Catalyst.) | Automated build, benchmarking, profiling and experimental optimization framework |
+| [Architect](https://github.com/SSTGxf/Architect) | Repository and software engineering tooling |
+| [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | iPhone system monitoring and developer connectivity experiments |
+
+## Technology
+
+C++20 · Python · HLSL · Swift · CMake · Direct3D 11/12 · Vulkan · Metal · GPU architecture · reverse engineering · console internals · performance profiling
+
+**Hardware testbeds:** AMD Radeon RX 5700 XT (RDNA1), EVGA GeForce GTX 570 (Fermi, 1.28 GB), AMD Ryzen 7 3800X.
+
+Most projects are experimental and in active development. Repository documentation and reproducible test results are the source of truth for current functionality.
