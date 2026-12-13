@@ -35,7 +35,7 @@ Self-taught developer from Alberta, Canada. I work on low-level graphics, hardwa
 
 | Project | Focus |
 | --- | --- |
-| [Catalyst](https://github.com/SSTGxf/Catalyst.) | Automated build, benchmarking, profiling and experimental optimization framework |
+| [Catalyst](https://github.com/SSTGxf/Catalyst) | Automated build, benchmarking, profiling and experimental optimization framework |
 | [Architect](https://github.com/SSTGxf/Architect) | Repository and software engineering tooling |
 | [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | iPhone system monitoring and developer connectivity experiments |
 
