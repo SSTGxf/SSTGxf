@@ -4,6 +4,10 @@ Self-taught developer from Alberta, Canada. I work on low-level graphics, hardwa
 
 > "if the math doesnt compute in my head, it wont on pc"
 
+## Latest benchmark · [ZERO](https://github.com/SSTGxf/Zero#ryzen-7-3800x-results)
+
+I built a Windows x64 profiler to see how thread placement affects my Ryzen 7 3800X. In a register-only FP32 FMA test, eight workers beat sixteen in all three runs, reaching **1.078 TFLOPS**. Next I'm testing how much of that throughput carries over to matrix multiplication.
+
 ## Current research & development
 
 - Extending the useful life of older GPUs through graphics backends, driver research and hardware-specific optimization.
@@ -35,13 +39,14 @@ Self-taught developer from Alberta, Canada. I work on low-level graphics, hardwa
 
 | Project | Focus |
 | --- | --- |
+| [ZERO](https://github.com/SSTGxf/Zero) | Zen 2 CPU profiling, core-to-core latency and AVX2/FMA benchmarks |
 | [Catalyst](https://github.com/SSTGxf/Catalyst) | Automated build, benchmarking, profiling and experimental optimization framework |
 | [Architect](https://github.com/SSTGxf/Architect) | Repository and software engineering tooling |
 | [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | iPhone system monitoring and developer connectivity experiments |
 
 ## Technology
 
-C++20 · Python · HLSL · Swift · CMake · Direct3D 11/12 · Vulkan · Metal · GPU architecture · reverse engineering · console internals · performance profiling
+C++20 · AVX2/FMA · Python · HLSL · Swift · CMake · Direct3D 11/12 · Vulkan · Metal · GPU architecture · reverse engineering · console internals · performance profiling
 
 **Hardware testbeds:** AMD Radeon RX 5700 XT (RDNA1), EVGA GeForce GTX 570 (Fermi, 1.28 GB), AMD Ryzen 7 3800X.
 
