@@ -24,6 +24,7 @@ I built a Windows x64 profiler to see how thread placement affects my Ryzen 7 38
 | [Pinyon-FH1Reimagined-DX11-Backend](https://github.com/SSTGxf/Pinyon-FH1Reimagined-DX11-Backend) | Feature-level 11_0 backend for FH1 recompilation; GTX 570 target |
 | [Ferrox / GTX-570-Driver](https://github.com/SSTGxf/GTX-570-Driver) | Experimental Fermi driver development and diagnostics |
 | [Pinyon-NFG](https://github.com/SSTGxf/Pinyon-NFG) | Experimental frame generation |
+| [SplitFrame Studio / Mirage](https://github.com/SSTGxf/SplitFrame-) | Experimental external dual-GPU frame interpolation for legacy GPUs; D3D11, Fermi-native generation and ETW display verification |
 | [AMD-Overhaul-Azimuth](https://github.com/SSTGxf/AMD-Overhaul-Azimuth-) | AMD RDNA optimization and D3D12 proxy experiments |
 | [ScarlettCompat](https://github.com/SSTGxf/ScarlettCompat) | Xbox Series compatibility layer research |
 | [SplatLauncher](https://github.com/SSTGxf/SplatLauncher) | Static ARM64 recompilation runtime and launcher |
