@@ -1,5 +1,12 @@
 # SSTG
 
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Graphics-17b8a6?style=for-the-badge" alt="FOCUS Graphics" />
+  <img src="https://img.shields.io/badge/RESEARCH-Compute-64748b?style=for-the-badge" alt="RESEARCH Compute" />
+  <img src="https://img.shields.io/badge/AI-Biology-2563eb?style=for-the-badge" alt="AI Biology" />
+  <img src="https://img.shields.io/badge/BASE-Alberta-22c55e?style=for-the-badge" alt="BASE Alberta" />
+</p>
+
 Self-taught developer from Alberta, Canada. I work on low-level graphics, hardware compatibility, reverse engineering, performance engineering and computational biology.
 
 > "if the math doesnt compute in my head, it wont on pc"
