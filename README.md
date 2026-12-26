@@ -27,30 +27,39 @@ I built a Windows x64 profiler to see how thread placement affects my Ryzen 7 38
 
 | Project | Focus |
 | --- | --- |
-| [DX11-Shift-Engine](https://github.com/SSTGxf/DX11-Shift-Engine) | Direct3D 11 renderer and launcher integration for Shift Engine |
-| [Pinyon-FH1Reimagined-DX11-Backend](https://github.com/SSTGxf/Pinyon-FH1Reimagined-DX11-Backend) | Feature-level 11_0 backend for FH1 recompilation; GTX 570 target |
-| [Ferrox / GTX-570-Driver](https://github.com/SSTGxf/GTX-570-Driver) | Experimental Fermi driver development and diagnostics |
-| [Pinyon-NFG](https://github.com/SSTGxf/Pinyon-NFG) | Experimental frame generation |
-| [SplitFrame Studio / Mirage](https://github.com/SSTGxf/SplitFrame-) | Experimental external dual-GPU frame interpolation for legacy GPUs; D3D11, Fermi-native generation and ETW display verification |
-| [AMD-Overhaul-Azimuth](https://github.com/SSTGxf/AMD-Overhaul-Azimuth-) | AMD RDNA optimization and D3D12 proxy experiments |
-| [ScarlettCompat](https://github.com/SSTGxf/ScarlettCompat) | Xbox Series compatibility layer research |
-| [SplatLauncher](https://github.com/SSTGxf/SplatLauncher) | Static ARM64 recompilation runtime and launcher |
+| [DX11-Shift-Engine](https://github.com/SSTGxf/DX11-Shift-Engine) | Integrates a Direct3D 11 renderer and launcher with Shift Engine for Forza Horizon. |
+| [Pinyon FH1 DX11 Backend](https://github.com/SSTGxf/Pinyon-FH1Reimagined-DX11-Backend) | Targets the GTX 570 with a Direct3D 11 backend for the recompiled Forza Horizon 1. |
+| [Ferrox / GTX-570-Driver](https://github.com/SSTGxf/GTX-570-Driver) | Investigates how Windows initializes the GTX 570 and detects connected displays. |
+| [Pinyon-NFG](https://github.com/SSTGxf/Pinyon-NFG) | Uses a neural model to generate intermediate frames for Pinyon Shift, targeting Intel NPUs. |
+| [SplitFrame Studio / Mirage](https://github.com/SSTGxf/SplitFrame-) | Tests whether a second GPU can generate extra frames and measures how many reach the display. |
+| [AMD-Overhaul-Azimuth](https://github.com/SSTGxf/AMD-Overhaul-Azimuth-) | Tests Direct3D 12 optimizations for Forza Horizon 2 on Azimuth with AMD RDNA GPUs. |
+| [Vodka Legacy](https://github.com/SSTGxf/vodka-legacy-i7-4790-) | Adapts Vodka for older Direct3D 12 GPUs that lack mesh shaders or hardware ray tracing. |
+| [ScarlettCompat](https://github.com/SSTGxf/ScarlettCompat) | Explores running Xbox Series X Game Core titles on Windows. |
+| [SplatLauncher](https://github.com/SSTGxf/SplatLauncher) | Organizes Splatoon 2 and 3 libraries, manages profiles and backs up saves. |
 
 ## Computational biology & GPU research
 
 | Project | Focus |
 | --- | --- |
-| [BioLLM](https://github.com/SSTGxf/BioLLM) | Sinclair biological knowledge model and Yamanaka predictive modeling research |
-| [BioCompute-RDNA](https://github.com/SSTGxf/BioCompute-RDNA) | Biological compute workloads and RDNA-specific acceleration research |
+| [BioLLM](https://github.com/SSTGxf/BioLLM) | Trains Sinclair to answer biology questions and Yamanaka to study protein sequences. |
+| [BioCompute-RDNA](https://github.com/SSTGxf/BioCompute-RDNA) | Uses Vulkan to train language models and benchmark matrix operations on the RX 5700 XT. |
 
 ## Developer & system tools
 
 | Project | Focus |
 | --- | --- |
-| [ZERO](https://github.com/SSTGxf/Zero) | Zen 2 CPU profiling, core-to-core latency and AVX2/FMA benchmarks |
-| [Catalyst](https://github.com/SSTGxf/Catalyst) | Automated build, benchmarking, profiling and experimental optimization framework |
-| [Architect](https://github.com/SSTGxf/Architect) | Repository and software engineering tooling |
-| [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | iPhone system monitoring and developer connectivity experiments |
+| [ZERO](https://github.com/SSTGxf/Zero) | Profiles Zen 2 CPUs and tests how thread placement affects matrix multiplication on the Ryzen 7 3800X. |
+| [Catalyst](https://github.com/SSTGxf/Catalyst) | Builds and benchmarks code revisions to check whether proposed optimizations improve performance. |
+| [Architect](https://github.com/SSTGxf/Architect) | Planned tools for managing repositories and software engineering projects. |
+| [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | Displays iPhone CPU, memory, battery and thermal data on a Windows PC. |
+| [Trinity Network](https://github.com/SSTGxf/Trinity-Network) | Planned dashboard for coordinating gaming tests, GPU workloads and AI training across three PCs. |
+
+## Portfolio & profile
+
+| Project | Focus |
+| --- | --- |
+| [SSTGxf.github.io](https://github.com/SSTGxf/SSTGxf.github.io) | Hosts my [engineering portfolio](https://sstgxf.github.io/) with project summaries, hardware and benchmark results. |
+| [SSTGxf](https://github.com/SSTGxf/SSTGxf) | Maintains this GitHub profile and the directory of my public projects. |
 
 ## Technology
 
