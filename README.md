@@ -11,6 +11,20 @@ Self-taught developer from Alberta, Canada. I work on low-level graphics, hardwa
 
 > "if the math doesnt compute in my head, it wont on pc"
 
+## Engineering portfolio
+
+**[View my technical portfolio and QA evidence](https://sstgxf.github.io/#career-evidence)** — documented tests, source code, raw benchmark links, architecture, and explicit limitations. Based in Alberta, Canada; interested in junior software QA, performance testing, GPU compute and developer tooling opportunities.
+
+| Selected work | Evidence |
+| --- | --- |
+| [Catalyst](https://github.com/SSTGxf/Catalyst) | Isolated Git revisions, repeated benchmarks, correctness and regression gates, reviewable optimization patches. |
+| [BioCompute-RDNA](https://github.com/SSTGxf/BioCompute-RDNA) | Native Vulkan compute and transformer training; [Apex 4.1 physical validation](https://github.com/SSTGxf/BioCompute-RDNA/blob/main/docs/RDNA2-VALIDATION-20261228.md), with V4.2 hardware qualification still pending. |
+| [ReXGlue-based DX11 backend](https://github.com/SSTGxf/Skate-2-DX11-Backend-) | [Physical GTX 570 and RX 5700 XT results](https://github.com/SSTGxf/Skate-2-DX11-Backend-/blob/main/README.md#direct3d-11-test-results), frame-time tails and GPU transfer diagnostics. Experimental community fork. |
+| [Trinity Network](https://github.com/SSTGxf/Trinity-Network) | Local tested worker orchestration, authenticated pairing, artifact verification and fault handling. Physical cluster qualification remains open. |
+| [ZERO](https://github.com/SSTGxf/Zero) | CPU SIMD, thread placement, matrix workload benchmarking and FP64 parity. |
+
+My workflow emphasizes reproducible baselines, explicit acceptance criteria, review of AI-assisted changes, and documenting what has and has not been demonstrated. Upstream and collaborator results are attributed where applicable.
+
 ## Latest benchmark · [ZERO](https://github.com/SSTGxf/Zero#ryzen-7-3800x-results)
 
 I built a Windows x64 profiler to see how thread placement affects my Ryzen 7 3800X. In a register-only FP32 FMA test, eight workers beat sixteen in all three runs, reaching **1.078 TFLOPS**. Next I'm testing how much of that throughput carries over to matrix multiplication.
@@ -52,7 +66,9 @@ I built a Windows x64 profiler to see how thread placement affects my Ryzen 7 38
 | [Catalyst](https://github.com/SSTGxf/Catalyst) | Builds and benchmarks code revisions to check whether proposed optimizations improve performance. |
 | [Architect](https://github.com/SSTGxf/Architect) | Planned tools for managing repositories and software engineering projects. |
 | [IOSTaskMan](https://github.com/SSTGxf/IOSTaskMan) | Displays iPhone CPU, memory, battery and thermal data on a Windows PC. |
-| [Trinity Network](https://github.com/SSTGxf/Trinity-Network) | Planned dashboard for coordinating gaming tests, GPU workloads and AI training across three PCs. |
+| [Trinity Network](https://github.com/SSTGxf/Trinity-Network) | Local-tested orchestration and pairing preview; physical multi-PC acceptance remains open. |
+| [Project Session](https://github.com/SSTGxf/Project-Session) | C++20 UDP loopback transport and diagnostic prototype; no playable multiplayer claim. |
+| [Discord Rich Presence](https://github.com/SSTGxf/Skate-2-Discord-Rich-Presence) | Windows companion with process detection, renderer classification and IPC diagnostics. |
 
 ## Portfolio & profile
 
